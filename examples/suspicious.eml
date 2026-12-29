@@ -1,0 +1,18 @@
+From: "Payroll at example-bank.test" <alerts@unrelated.test>
+Reply-To: collect@attacker.test
+To: employee@example.test
+Subject: Urgent account review
+Authentication-Results: mx.test; spf=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="boundary"
+
+--boundary
+Content-Type: text/plain; charset=utf-8
+
+Review immediately at https://outside.test/login
+--boundary
+Content-Type: application/octet-stream; name="invoice.js"
+Content-Disposition: attachment; filename="invoice.js"
+
+This is synthetic inert fixture data, not executable content.
+--boundary--
